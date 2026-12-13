@@ -96,10 +96,10 @@ export default function Home() {
                         description="標準ライブラリの枠を超えた高精度な数学演算、低レイヤのアルゴリズム、および日常的なシステム制御を単一のパッケージに統合した、開発者向けの強力なユーティリティモジュールです。"
                         footer={
                             <a
-                            href="https://github.com/LQEC87/useful_functions"
-                            className="text-sm font-medium text-sky-400 transition hover:text-sky-300"
+                                href="https://github.com/LQEC87/useful_functions"
+                                className="text-sm font-medium text-sky-400 transition hover:text-sky-300"
                             >
-                            詳細を見る →
+                                詳細を見る →
                             </a>
                         }
                     />
@@ -110,18 +110,26 @@ export default function Home() {
                         description="KaTeX数式対応のMarkdownエディタ（Next.js製）"
                         footer={
                             <a
-                            href="https://github.com/LQEC87/ink-md-editor"
-                            className="text-sm font-medium text-sky-400 transition hover:text-sky-300"
+                                href="https://github.com/LQEC87/ink-md-editor"
+                                className="text-sm font-medium text-sky-400 transition hover:text-sky-300"
                             >
-                            詳細を見る →
+                                詳細を見る →
                             </a>
                         }
                     />
 
                     <Card
-                        tag="RDB"
-                        title="体調管理報告アプリ"
-                        description="データベースの授業で、コロナによる学校閉鎖中の体調管理を報告するアプリケーションを作成。"
+                        tag="LLM"
+                        title="地元の翻訳者"
+                        description="ローカルLLMでサーバーを立て、翻訳アプリを作成しました。使ってください。"
+                        footer={
+                            <a
+                                href="https://translate-app.lqec87.workers.dev"
+                                className="text-sm font-medium text-sky-400 transition hover:text-sky-300"
+                            >
+                                詳細を見る →
+                            </a>
+                        }
                     />
 
                     <Card
@@ -136,10 +144,10 @@ export default function Home() {
                         description="!FORK PROJECT! primesieve C++ ライブラリ用の Python バインディング。どんな純粋なPythonコードよりも、桁違いに高速に素数を生成します！"
                         footer={
                             <a
-                            href="https://github.com/LQEC87/primesieve-python"
-                            className="text-sm font-medium text-sky-400 transition hover:text-sky-300"
+                                href="https://github.com/LQEC87/primesieve-python"
+                                className="text-sm font-medium text-sky-400 transition hover:text-sky-300"
                             >
-                            詳細を見る →
+                                詳細を見る →
                             </a>
                         }
                     />
@@ -150,10 +158,10 @@ export default function Home() {
                         description="一番最初に作成した私のウェブサイト"
                         footer={
                             <a
-                            href="https://lqec87.github.io/"
-                            className="text-sm font-medium text-sky-400 transition hover:text-sky-300"
+                                href="https://lqec87.github.io/"
+                                className="text-sm font-medium text-sky-400 transition hover:text-sky-300"
                             >
-                            詳細を見る →
+                                詳細を見る →
                             </a>
                         }
                     />
