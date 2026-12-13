@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "predev": "next build && wrangler dev"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",
@@ -21,8 +22,7 @@
     "remark-gfm": "^4.0.1",
     "remark-html": "^16.0.1",
     "remark-math": "^6.0.0",
-    "remark-rehype": "^11.1.2",
-    "shiki": "^4.6.1"
+    "remark-rehype": "^11.1.2"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
@@ -33,6 +33,11 @@
     "eslint": "^10",
     "eslint-config-next": "16.5.1",
     "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "typescript": "^5",
+    "wrangler": "^4.173.1"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "workerd@1.20261208.1": true
   }
 }

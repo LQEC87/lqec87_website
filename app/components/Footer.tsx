@@ -1,4 +1,3 @@
-import Link from "next/link";
 
 export function Footer() {
   return (
@@ -24,12 +23,12 @@ export function Footer() {
           >
             GitHub
           </a>
-          <Link
+          <a
             href="/sitemap.xml"
             className="hover:text-slate-200 transition-colors"
           >
             Sitemap
-          </Link>
+          </a>
         </div>
       </div>
     </footer>
