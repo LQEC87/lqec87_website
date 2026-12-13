@@ -28,8 +28,11 @@ export default function ThankYou() {
         <>
             <section className="mx-auto max-w-5xl px-4 py-16 sm:px-6">
                 <h1 className="text-6xl text-center">Thank you for your inquiry.</h1>
-                <div className="mt-12 mx-20">
+                {/* <div className="mt-12 mx-20">
                     管理者に送信されました。返信に時間が掛かる場合があります。ご容赦ください。<br />
+                </div> */}
+                <div>ここは設計中です。実装までしばらくお待ちください。</div>
+                <div>
                     {seconds} 秒後に戻ります...
                 </div>
             </section>
