@@ -32,7 +32,10 @@ export default function ThankYou() {
                 {/* <div className="mx-20">
                     管理者に送信されました。返信に時間が掛かる場合があります。ご容赦ください。<br />
                 </div> */}
-                <div>ここは設計中です。実装までしばらくお待ちください。</div>
+                <div>
+                    ここは設計中です。実装までしばらくお待ちください。
+                    メールはこちら：<a href="mailto:contact@lqec87.dev">contact@lqec87.dev</a>
+                </div>
                 <div>
                     {seconds} 秒後に戻ります...
                 </div>

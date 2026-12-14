@@ -184,12 +184,12 @@ export default function Home() {
                             <label htmlFor="name">
                                 お名前
                             </label>
-                            <input type="text" name="name" id="name" placeholder="名の前 太郎" required className="h-10 bg-stone-300 text-2xl text-black" />
+                            <input type="text" name="name" id="name" autoComplete="name" placeholder="名の前 太郎" required className="h-10 bg-stone-300 text-2xl text-black" />
                             <div className="h-10"></div>
                             <label htmlFor="name">
                                 メールアドレス
                             </label>
-                            <input type="email" name="email" id="email" placeholder="taro@example.com" required className="h-6 bg-stone-300 text-md text-black" />
+                            <input type="email" name="email" id="email" autoComplete="email" placeholder="taro@example.com" required className="h-6 bg-stone-300 text-md text-black" />
                             <div className="h-10"></div>
                             <label htmlFor="content">内容</label>
                             <textarea name="content" id="content" placeholder="お問い合わせ内容を入力してください" required className="h-50 min-h-12 max-h-200 bg-stone-300 font-mono text-black"></textarea>
